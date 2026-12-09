@@ -90,10 +90,13 @@ To root system, follow this:
 
 Download apk file from here with your computer
 https://github.com/topjohnwu/magisk/
-Rename apk to zip. push it to internal storage.
+
+Rename apk to zip.
 
 Connect N2 with micro USB cable to the computer.
 With cmd:
+
+```adb push Magisk-v31.1.zip /storage/emulated/0/Download```
 
 ```adb push magisk.zip /sdcard/
 adb reboot recovery```
