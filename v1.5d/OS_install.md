@@ -96,9 +96,10 @@ Rename apk to zip.
 Connect N2 with micro USB cable to the computer.
 With cmd:
 
-```adb push Magisk-v31.1.zip /storage/emulated/0/Download```
+```adb push Magisk-v31.1.zip /storage/emulated/0/Download
 
-```adb push magisk.zip /sdcard/
+adb push magisk.zip /sdcard/
+
 adb reboot recovery```
 
 Reboot to recovery and Apply update from internal storage.
